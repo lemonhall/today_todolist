@@ -66,4 +66,8 @@ npm run tauri:build
 - 通过Tauri API可以访问本地系统功能
 - 使用 `tauri-plugin-window-state` 插件自动保存和恢复窗口状态。
 
-若要了解更多关于Tauri开发环境设置的信息，请参阅[SETUP_TAURI.md](./SETUP_TAURI.md)文件。 
+若要了解更多关于Tauri开发环境设置的信息，请参阅[SETUP_TAURI.md](./SETUP_TAURI.md)文件。
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
